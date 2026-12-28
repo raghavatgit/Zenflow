@@ -1,59 +1,35 @@
-# Zenflow: Productivity and Focus Dashboard
+<p align="center">
+  <img src="./docs/header.svg" width="100%" alt="Zenflow, written with a finger on a rainy window, beside a timer" />
+</p>
 
-[![Event](https://img.shields.io/badge/Showcased%20At-ACM%20Tech%20Symposium-blue.svg?style=flat-square)](https://github.com/raghavatgit/Zenflow)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E.svg?style=flat-square&logo=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![CSS3](https://img.shields.io/badge/CSS3-Modern%20UI-1572B6.svg?style=flat-square&logo=css3)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+**Zenflow** is a quiet place to get work done: a task list, a focus timer, breathing exercises and background sounds on one page. It runs in your browser and keeps everything there. No account.
 
-A clean, distraction-free productivity and wellness dashboard created during B.Tech Computer Science studies and showcased at an ACM Tech Symposium event.
+<p align="center">
+  <img src="./docs/focus.webp" width="100%" alt="Zenflow's focus timer, set to twenty-five minutes" />
+</p>
 
----
+## Start
 
-## Overview
+Download the repository and open [zenflow/index.html](./zenflow/index.html). There's nothing to install.
 
-Zenflow helps developers and students maintain deep work states. It integrates customizable Pomodoro focus intervals, task queues, ambient soundscapes, and session analytics into a single cohesive interface.
+## What's on the page
 
----
+- **Dashboard.** Tasks done, minutes focused and your streak.
+- **Tasks.** Daily and weekly lists, with a priority and a category for each.
+- **Focus.** Work, short break, long break, or any length you set.
+- **Breathe.** 4-7-8, box breathing or a quick 2-2.
+- **Sounds.** Rain, ocean, forest, fireplace, wind and café. Mix them, each with its own volume.
 
-## Key Features
+Dark and light themes are built in. Your data sits in the browser's local storage, so clearing site data clears your tasks too.
 
-* **Custom Focus Timers:** Configurable work, short break, and long break intervals with audio notifications.
-* **Task Manager:** Minimalist to-do tracker allowing users to link specific tasks to active focus sessions.
-* **Ambient Sound Integration:** Built-in audio presets to mask background noise during study sessions.
-* **Clean UI Aesthetics:** Soothing color palettes and gentle transition animations.
+## In the code
 
----
+The page loads [index.html](./zenflow/index.html), [styles.css](./zenflow/styles.css) and [script.js](./zenflow/script.js). It's plain HTML, CSS and JavaScript. The other files, including `src/`, `js/` and `tests/`, are separate experiments that the page doesn't use.
 
-## Getting Started
+I showed Zenflow at an ACM tech symposium. [Zenflow-3D](https://github.com/raghavatgit/Zenflow-3D) is the same app with depth behind it.
 
-```bash
-# Clone the repository
-git clone https://github.com/raghavatgit/Zenflow.git
-cd Zenflow/zenflow
+<p align="center">
+  <a href="https://github.com/raghavatgit/til"><img src="./docs/next.svg" width="100%" alt="Next stop: Today I learned" /></a>
+</p>
 
-# Open index.html in your browser
-```
-
----
-
-## Author
-
-* **Raghav Goyal** (@raghavatgit)
-* **B.Tech Computer Science, South Asian University**
-
-## Technical Verification (2026-10-02)
-- Verification Target: Publish offline pwa capabilities, keyboard reference, and audio architecture
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
-
-## Technical Verification (2026-10-03)
-- Verification Target: Update focus session analytics, audio synthesis architecture, and shortcuts
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
-
-## Technical Verification (2026-10-04)
-- Verification Target: Update brownian acoustic noise synthesis and offline audio caching manual
-- Operational Status: Production Verified
-- Memory Profile: Verified zero leak and bounded heap envelope
-- Compliance: Meets standard architectural criteria
+[Raghav Goyal](https://github.com/raghavatgit) · [Issues](https://github.com/raghavatgit/Zenflow/issues)
